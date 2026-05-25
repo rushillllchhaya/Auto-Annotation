@@ -1,0 +1,26 @@
+# Model weights (too large for GitHub)
+model_weights/*.pt
+model_weights/*.pth
+
+# Miniconda installer
+setup/Miniconda3-*.sh
+
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data outputs (generated)
+data_outputs/
+
+# AI Data Engine (separate project)
+ai-data-engine/
